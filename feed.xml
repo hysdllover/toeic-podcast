@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>토익 단어 팟캐스트</title>
+  <link>https://hysdllover.github.io/toeic-podcast/</link>
+  <language>ko</language>
+  <description>토익 LC 고난도 어휘·콜로케이션 410개와 Part 3·4 표현 359개. 영어 → 한국어 뜻 → 영어 순서, 미국·영국·호주 발음.</description>
+  <itunes:author>서현</itunes:author>
+  <itunes:image href="https://hysdllover.github.io/toeic-podcast/cover.jpg"/>
+  <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>serial</itunes:type>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>토익 LC 어휘 01</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-01.mp3" length="2416665" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-01.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:01:00 +0000</pubDate>
+    <itunes:duration>302</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 02</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-02.mp3" length="2357145" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-02.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:02:00 +0000</pubDate>
+    <itunes:duration>294</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 03</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-03.mp3" length="2393817" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-03.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:03:00 +0000</pubDate>
+    <itunes:duration>299</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 04</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-04.mp3" length="2427993" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-04.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:04:00 +0000</pubDate>
+    <itunes:duration>303</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 05</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-05.mp3" length="2408985" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-05.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:05:00 +0000</pubDate>
+    <itunes:duration>301</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 06</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-06.mp3" length="2429529" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-06.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:06:00 +0000</pubDate>
+    <itunes:duration>303</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 07</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-07.mp3" length="2337945" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-07.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:07:00 +0000</pubDate>
+    <itunes:duration>292</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 08</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-08.mp3" length="2405145" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-08.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:08:00 +0000</pubDate>
+    <itunes:duration>300</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 09</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-09.mp3" length="2380761" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-09.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:09:00 +0000</pubDate>
+    <itunes:duration>297</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 LC 어휘 10</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/lc-10.mp3" length="2597530" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-lc-10.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:10:00 +0000</pubDate>
+    <itunes:duration>324</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 01</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-01.mp3" length="2466783" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-01.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:11:00 +0000</pubDate>
+    <itunes:duration>308</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 02</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-02.mp3" length="2476191" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-02.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:12:00 +0000</pubDate>
+    <itunes:duration>309</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 03</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-03.mp3" length="2394207" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-03.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:13:00 +0000</pubDate>
+    <itunes:duration>299</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 04</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-04.mp3" length="2484063" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-04.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:14:00 +0000</pubDate>
+    <itunes:duration>310</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 05</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-05.mp3" length="2719455" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-05.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:15:00 +0000</pubDate>
+    <itunes:duration>339</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 06</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-06.mp3" length="2642271" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-06.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:16:00 +0000</pubDate>
+    <itunes:duration>330</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 07</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-07.mp3" length="2370399" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-07.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:17:00 +0000</pubDate>
+    <itunes:duration>296</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 08</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-08.mp3" length="2345439" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-08.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:18:00 +0000</pubDate>
+    <itunes:duration>293</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>토익 Part 3·4 표현 09</title>
+    <enclosure url="https://hysdllover.github.io/toeic-podcast/p34-09.mp3" length="2387487" type="audio/mpeg"/>
+    <guid isPermaLink="false">toeic-podcast-p34-09.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 09:19:00 +0000</pubDate>
+    <itunes:duration>298</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>
